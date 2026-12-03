@@ -1,8 +1,8 @@
 # SUNSET HOOK — 3 Laps, 4 Cars, 14 Checkpoints, 1 Flag
 
-[![Rank](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmake.fun%2Fapi%2Fcompetitions%2Fbest-racing-game-20261202-2000%2Fleaderboard&query=%24.entries%5B%3F(%40.handle%3D%3D%27dewi-123%27)%5D.rank&label=rank&prefix=%23&color=brightgreen)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![Reward](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmake.fun%2Fapi%2Fcompetitions%2Fbest-racing-game-20261202-2000%2Fleaderboard&query=%24.entries%5B%3F(%40.handle%3D%3D%27dewi-123%27)%5D.prizeUsd&label=reward&prefix=%24&color=gold)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![Live](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmake.fun%2Fapi%2Fcompetitions%2Fbest-racing-game-20261202-2000%2Fleaderboard&query=%24.entries%5B%3F(%40.handle%3D%3D%27dewi-123%27)%5D.score&label=score&color=blue)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![Rank](https://make.fun/badge/best-racing-game-20261202-2000/dewikagura/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![Reward](https://make.fun/badge/best-racing-game-20261202-2000/dewikagura/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 **Outrun the pack before the last lap.** A 3-lap circuit race on the Sunset Hook
 coastal circuit against three rubber-band rivals — TIDE, EMBER and VIOLET. You
